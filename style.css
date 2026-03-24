@@ -1,0 +1,112 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    z-index: 999;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 50px 11px 40px;
+
+}
+
+nav h1 {
+    font-family: 'Irish Grover', cursive !important;
+    font-weight: 400;
+
+}
+
+ul {
+    display: flex;
+    margin-right: 100px
+}
+
+ul>li {
+    list-style: none;
+
+}
+
+ul>li>a {
+    font-family: 'Irish Grover', cursive !important;
+    font-weight: 400;
+    color: black;
+    text-decoration: none;
+    font-size: 19pt;
+    margin: 25px;
+    position: relative;
+}
+
+li>a::after {
+    position: absolute;
+    content: '';
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, rgba(17, 0, 255, 0.632));
+    transition: width 0.5s ease;
+}
+
+li>a:hover::after {
+    width: 100%;
+}
+
+/*aside from here i start the body of the site */
+
+section {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+section>.presentation-box {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.presentation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 420px;
+}
+
+img {
+    width: 420px;
+    height: 420px;
+    filter: drop-shadow(9px 3px 10px rgba(0, 0, 0, 0.5));
+    z-index: 999;
+}
+
+h2 {
+    font-family: "DynaPuff", system-ui;
+    font-weight: 500;
+    font-size: 4.2rem;
+    line-height: 5.4rem;
+}
+
+p {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 2rem 20px;
+    font-weight: 500;
+    color: #828282;
+}
+
+span {
+    font-family: "DynaPuff", system-ui;
+    font-size: 4.2rem;
+    font-weight: 500;
+    color: #8257E6;
+    line-height: 5.4rem;
+    display: block;
+}
+
